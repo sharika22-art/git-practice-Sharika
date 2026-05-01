@@ -1,0 +1,1 @@
+This is a simple project to learn the workflow of git that includes some basic python functions.
